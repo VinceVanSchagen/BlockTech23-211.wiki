@@ -1,11 +1,13 @@
 # Target Audience
 
-Think about your target audience. It always helps to have one core audience you will be designing for. For example; sport fanatics to match people based on sports, netflixers to match people based on what series they want to watch etc. 
+**Doelgroep: blinde of slechtziende mensen:** Het volgende ben ik te weten gekomen door onderzoek over ontwerpen voor mensen met een visuele beperking.
+-Gebruik geen muis om te navigeren maar gebruik een toetsenbord.
+-In het geval van mobile designs, maak voice command accesible. de functie zit ingebouwd in de meeste telefoons.
 
-- What do you know about these people
-- What are their wishes and challenges? 
-- Can you find more information about them online? 
-- Can you talk to a few members of your target audience to ask them what they think is important?
+> When designing your app, keep in mind that users should, at minimum, be able to perform the main task of your app using VoiceOver or TalkBack. For an app like Uber, the main task is being able to order a car to your location. Netflix’s main task is being able to navigate to content and hit Play.
+>Willow tree
+
+
 
 Methods that can be used for research:
 * https://cmdmethods.nl/cards/stepping-stones/empathy-map
