@@ -1,6 +1,6 @@
 # Concept
 
-## Het concept 
+**Het concept**
 
 Een matching applicatie die blinde of slechtziende mensen koppelt aan blinden geleide honden.
 ---
