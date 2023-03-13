@@ -1,9 +1,9 @@
 # Concept
 
-Write about your ideas and concepts you have come up with for the matching application.
-
-- Did you look at other matching applications for ideas?
-- What features do other matching applications have?
+## Het concept: 
+Een matching applicatie die blinde of slechtziende mensen koppelt aan blinden geleide honden.
+---
+De feature die ik uitwerk is het bewerken van je profiel, vanaf de kant van de slechtziende.
 
 Methods that can be used for research:
 * https://cmdmethods.nl/cards/library/benchmark-creation
