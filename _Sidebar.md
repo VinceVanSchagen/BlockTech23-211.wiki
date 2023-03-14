@@ -23,5 +23,4 @@
 
 ## Meta 
 * [Feedback](https://github.com/VinceVanSchagen/BlockTech23-211/wiki/feedback)
-* [Process](https://github.com/VinceVanSchagen/BlockTech23-211/wiki/process)
 * [Resources](https://github.com/VinceVanSchagen/BlockTech23-211/wiki/resources)

@@ -2,7 +2,9 @@
 
 **Hieronder laat ik de wireframe en veschillende staten zien**
 ---
-![wireframe](../images/Wireframe.png)
+![wireframe](/images/Wireframe.png)
+
+<img src="/images/Wireframe.png" alt="wireframe">
 
 ![blank state](../images/Leeg.png)
 Dit is wat je zou zien als je alle gegevens hebt weggehaald. Dit is niet de normale state, gezien het profiel bewerken is en niet maken. 
