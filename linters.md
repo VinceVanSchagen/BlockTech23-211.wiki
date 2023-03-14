@@ -8,7 +8,6 @@ Im stel mijn voorkeuren in via de extensie.
 Ik heb een tutorial gevolgd (vermeld bij bronnen), genaamd: How To Setup Prettier.
 Dit is de regel die ik in de command line heb uitgevoerd:
 npm install --save-dev --save-exact prettier
----
 Ik hou de standaard stijl regels. Ik heb zelf nog geen sterke eigen stijl ontworpen dus vind ik het prima dat prettier dit voor mij bepaald. Het lukte mij niet om het in te stellen dat als je saved prettier automatisch je code format, dus doe ik het via de command line met "npx prettier --write ." Op deze manier pak ik alles.
 
 ### .prettierignore
