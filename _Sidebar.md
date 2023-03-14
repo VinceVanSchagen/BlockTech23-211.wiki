@@ -10,7 +10,6 @@
 * [Version Control](https://github.com/VinceVanSchagen/BlockTech23-211/wiki/git)
 * [Local Dev Environment](https://github.com/VinceVanSchagen/BlockTech23-211/wiki/local)
 * [Linters and Standards](https://github.com/VinceVanSchagen/BlockTech23-211/wiki/linters)
-* [Deployment](https://github.com/VinceVanSchagen/BlockTech23-211/wiki/deployment)
 
 ## Server-side
 * [Templating engine](https://github.com/VinceVanSchagen/BlockTech23-211/wiki/templating)

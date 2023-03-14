@@ -1,8 +1,7 @@
 # Interface
 
-Create a wireframe (lo-fi/high-fi) to sketch out how your interface should look. If you want you can also apply design and styling and create a full blown visual interface but you don't want to spend too much time creating visual designs.
-
-
+**Hieronder laat ik de wireframe en veschillende staten zien**
+---
 ![wireframe](../images/Wireframe.png)
 
 ![blank state](../images/Leeg.png)

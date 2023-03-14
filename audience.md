@@ -1,6 +1,7 @@
 # Target Audience
 
-**Doelgroep: blinde of slechtziende mensen:** 
+### 
+Doelgroep: blinde of slechtziende mensen
 ---
 Het volgende ben ik te weten gekomen door onderzoek over ontwerpen voor mensen met een visuele beperking.
 -Gebruik geen muis om te navigeren maar gebruik een toetsenbord.
@@ -11,7 +12,3 @@ Het volgende ben ik te weten gekomen door onderzoek over ontwerpen voor mensen m
 
 
 
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/stepping-stones/empathy-map
-* https://cmdmethods.nl/cards/field/interview
-* https://cmdmethods.nl/cards/field/focus-group
