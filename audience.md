@@ -1,6 +1,7 @@
 # Target Audience
 
-**Doelgroep: blinde of slechtziende mensen:** Het volgende ben ik te weten gekomen door onderzoek over ontwerpen voor mensen met een visuele beperking.
+**Doelgroep: blinde of slechtziende mensen:** 
+Het volgende ben ik te weten gekomen door onderzoek over ontwerpen voor mensen met een visuele beperking.
 -Gebruik geen muis om te navigeren maar gebruik een toetsenbord.
 -In het geval van mobile designs, maak voice command accesible. de functie zit ingebouwd in de meeste telefoons.
 
