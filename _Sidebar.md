@@ -4,7 +4,7 @@
 * [Job Stories](https://github.com/VinceVanSchagen/BlockTech23-211/wiki/story)
 * [Requirements](https://github.com/VinceVanSchagen/BlockTech23-211/wiki/requirements)
 * [Design & Styling](https://github.com/VinceVanSchagen/BlockTech23-211/wiki/design)
-* [Interface](https://github.com/VinceVanSchagen/BlockTech23-211/wikiwiki/interface)
+* [Interface](https://github.com/VinceVanSchagen/BlockTech23-211/wiki/interface)
 
 ## Configuration
 * [Version Control](https://github.com/VinceVanSchagen/BlockTech23-211/wiki/git)
